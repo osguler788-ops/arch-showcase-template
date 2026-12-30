@@ -1,0 +1,290 @@
+{
+  "project": {
+    "name": "ATELIER PAVILION",
+    "subtitle": "İnteraktif Mimari Sunum Şablonu — Demo Proje",
+    "location": "Örnek Yerleşke",
+    "siteTitle": "Kültür Kampüsü",
+    "siteDescription": "Çevre yapıları tanımak için noktalara tıklayın veya doğrudan ana yapının içine geçin.",
+    "manifestoTitle": "Işık, Taş ve Açıklık Üzerine",
+    "manifestoLead": "Bu demo içerik, şablonun herhangi bir mimari projeye nasıl saniyeler içinde uyarlandığını göstermek için hazırlanmıştır. Tüm metinler, renkler, görseller ve 360° bağlantılar yalnızca bu JSON dosyasından yönetilir.",
+    "manifestoPillars": [
+      {
+        "label": "Kentsel Yerleşim",
+        "text": "Avlu ekseni üzerinden çevre binalarla yaya sürekliliği kurar."
+      },
+      {
+        "label": "Işık & Atmosfer",
+        "text": "Yüksek kontrastlı iç mekan kurgusu malzeme dokularını ve perspektifi öne çıkarır."
+      },
+      {
+        "label": "Esnek Şablon",
+        "text": "3, 5, 10 veya 20+ fark etmeksizin istediğiniz sayıda 360° nokta otomatik ok açılarıyla çalışır."
+      }
+    ],
+    "theme": {
+      "background": "#0D0B0A",
+      "panel": "rgba(18, 15, 13, 0.8)",
+      "panelStrong": "rgba(14, 12, 10, 0.92)",
+      "accent": "#C89B54",
+      "accentBright": "#E5C27F",
+      "secondarySurface": "#182D24",
+      "textPrimary": "#F4EFE6",
+      "textSecondary": "#B8AFA1",
+      "textMuted": "#8C8274"
+    }
+  },
+  "ui": {
+    "stepOverview": "Yerleşke",
+    "stepOverviewShort": "Yerleşke",
+    "stepCutaway": "İç Mekan",
+    "stepCutawayShort": "İç Mekan",
+    "stepTour": "360° Gezinti",
+    "stepTourShort": "Gezinti",
+    "enterBuilding": "Mekanın İçine Gir",
+    "startTour": "360° Mekanda Gezin",
+    "materials": "Malzemeler",
+    "about": "Proje Hakkında",
+    "share": "Paylaş",
+    "backToCutaway": "İç Mekana Dön",
+    "backShort": "Geri",
+    "skip": "Atla",
+    "approaching": "Mekana yaklaşılıyor…",
+    "swipeHintOverview": "Haritayı sağa/sola kaydırın",
+    "swipeHintCutaway": "← Kesiti sağa/sola kaydırın →",
+    "dragHint360": "Etrafa bakmak için sürükleyin",
+    "zoomHint": "Yakınlaştırmak için çift dokunun veya kıstırın",
+    "previewBadge": "Önizleme · Yeni 360° Render Bekleniyor",
+    "planTitle": "Kat Planı",
+    "planHint": "Noktaya tıklayarak ışınlanın",
+    "nodesToggle": "Noktalar",
+    "qrTitle": "Telefondan Aç",
+    "qrSubtitle": "Kamerayla okutarak bu adresi mobilde açın",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı"
+  },
+  "media": {
+    "overviewImage": "/media/overview.webp",
+    "overviewPortraitImage": "/media/overview_portrait.webp",
+    "hasPortraitOverview": false,
+    "cutawayImage": "/media/cutaway.webp",
+    "cutawayPortraitImage": "/media/cutaway_portrait.webp",
+    "hasPortraitCutaway": false,
+    "floorplanImage": "/media/floorplan.svg",
+    "mediaVersion": "demo-v1"
+  },
+  "buildings": [
+    {
+      "id": "pavilion",
+      "name": "Atelier Pavilion",
+      "subtitle": "Ana Proje · İzometrik Kesit & İç Mekan",
+      "coordinates": { "x": 64.5, "y": 68 },
+      "portraitCoordinates": { "x": 50, "y": 72 },
+      "isTarget": true,
+      "category": "Ana Proje"
+    },
+    {
+      "id": "north_hall",
+      "name": "Kuzey Sergi Salonu",
+      "subtitle": "Örnek Referans Yapı",
+      "coordinates": { "x": 45, "y": 32 },
+      "portraitCoordinates": { "x": 48, "y": 24 },
+      "isTarget": false,
+      "category": "Kültürel Yapı",
+      "functionDesc": "Süreli sergilere ve kamusal buluşmalara ev sahipliği yapan örnek çevre blok.",
+      "materiality": "Brüt taş kaide, koyu çelik doğrama ve cam saçak.",
+      "relationToTarget": "Giriş avlusundan ana yapıya doğrudan görsel aks kurar."
+    },
+    {
+      "id": "west_library",
+      "name": "Batı Arşiv Binası",
+      "subtitle": "Örnek Referans Yapı",
+      "coordinates": { "x": 29, "y": 48 },
+      "portraitCoordinates": { "x": 26, "y": 46 },
+      "isTarget": false,
+      "category": "Eğitim & Arşiv",
+      "functionDesc": "Çalışma salonları ve dijital arşivin yer aldığı sakin yerleşke kanadı.",
+      "materiality": "Doğal traverten kaplama ve sıcak ahşap güneş kırıcılar.",
+      "relationToTarget": "Batı yaya yolunu avlunun ana girişine yönlendirir."
+    },
+    {
+      "id": "east_plaza",
+      "name": "Doğu Terası",
+      "subtitle": "Açık Alan Referansı",
+      "coordinates": { "x": 72, "y": 34 },
+      "portraitCoordinates": { "x": 74, "y": 34 },
+      "isTarget": false,
+      "category": "Açık Alan",
+      "functionDesc": "Etkinlikler ve dinlenme için kullanılan ağaçlıklı kamusal avlu.",
+      "materiality": "Doğal taş döşeme ve alçak peyzaj aydınlatmaları.",
+      "relationToTarget": "Dış mekan oturumlarıyla yapının geçirgen cephesine açılır."
+    }
+  ],
+  "pins": [
+    {
+      "id": "zone_atrium",
+      "number": "01",
+      "title": "Merkez Atrium & Karşılama",
+      "shortLabel": "Atrium",
+      "coordinates": { "x": 51, "y": 36 },
+      "portraitCoordinates": { "x": 50, "y": 34 },
+      "summary": "Ziyaretçiyi karşılayan yüksek tavanlı merkez hacim. Diğer tüm bölümler bu odak etrafında açılır.",
+      "lightingNote": "Yumuşak tavan yıkaması ve odak noktalarında sıcak noktasal spotlar.",
+      "panoImage": "/media/panos/node_02_atrium.jpg",
+      "initialYawDeg": 0,
+      "materialIds": ["travertine", "brushed_brass"]
+    },
+    {
+      "id": "zone_gallery",
+      "number": "02",
+      "title": "Galeri Salonu",
+      "shortLabel": "Galeri",
+      "coordinates": { "x": 35, "y": 50 },
+      "portraitCoordinates": { "x": 30, "y": 48 },
+      "summary": "Sergileme ve odaklanmış buluşmalar için tasarlanan sakin batı kanadı.",
+      "lightingNote": "Yüzeyleri sıyıran sıcak lineer aydınlatma.",
+      "panoImage": "/media/panos/node_03_gallery.jpg",
+      "initialYawDeg": 20,
+      "materialIds": ["walnut", "travertine"]
+    },
+    {
+      "id": "zone_studio",
+      "number": "03",
+      "title": "Atölye & Mutfak Hattı",
+      "shortLabel": "Atölye",
+      "coordinates": { "x": 50, "y": 65 },
+      "portraitCoordinates": { "x": 50, "y": 64 },
+      "summary": "Üretim ve servis akışının kesintisiz izlenebildiği şeffaf çekirdek alan.",
+      "lightingNote": "Doğrusal görev aydınlatması ve sıcak metal vurgular.",
+      "panoImage": "/media/panos/node_04_studio.jpg",
+      "initialYawDeg": -20,
+      "materialIds": ["travertine", "walnut"]
+    },
+    {
+      "id": "zone_lounge",
+      "number": "04",
+      "title": "Teras Lounge",
+      "shortLabel": "Lounge",
+      "coordinates": { "x": 66, "y": 49 },
+      "portraitCoordinates": { "x": 72, "y": 48 },
+      "summary": "Özel toplantı ve dinlenme için akustik olarak ayrışan doğu hacmi.",
+      "lightingNote": "Düşük ortam ışığı ve sıcak vurgu lambaları.",
+      "panoImage": "/media/panos/node_05_lounge.jpg",
+      "initialYawDeg": 40,
+      "materialIds": ["brushed_brass", "walnut"]
+    }
+  ],
+  "macroDetails": [
+    {
+      "id": "travertine",
+      "name": "Honlu Doğal Traverten",
+      "zone": "Duvarlar & Zemin",
+      "image": "/media/textures/travertine.webp",
+      "originNote": "Mat yüzeyli, sıcak bej tonlu doğal taş kaplama.",
+      "finishSpec": "Açık gözenekli honlu yüzey · ince derz birleşimi.",
+      "lightingInteraction": "Yumuşak yan ışıkta derin doğal doku gölgeleri üretir.",
+      "architecturalRole": "Mekanın sakin ve zamansız ana zeminini oluşturur."
+    },
+    {
+      "id": "walnut",
+      "name": "Doğal Yağlı Ceviz Ahşap",
+      "zone": "Mobilya & Paneller",
+      "image": "/media/textures/walnut.webp",
+      "originNote": "Sıcak damarlı masif ceviz kaplama.",
+      "finishSpec": "Mat doğal yağ korumalı · yuvarlatılmış kenar profili.",
+      "lightingInteraction": "Sıcak spot ışığı altında davetkar kehribar tonlar verir.",
+      "architecturalRole": "Taş kabuğa dokunsal sıcaklık katar."
+    },
+    {
+      "id": "brushed_brass",
+      "name": "Fırçalanmış Eskitme Pirinç",
+      "zone": "Aydınlatma & Doğrama Detayları",
+      "image": "/media/textures/brushed_brass.webp",
+      "originNote": "İnce saten dokulu metal aksan detayı.",
+      "finishSpec": "Doğal patina korumalı mat cila.",
+      "lightingInteraction": "Odak noktalarında zarif ve yumuşak yansımalar oluşturur.",
+      "architecturalRole": "Yönlendirme ve geçiş eşiklerini vurgular."
+    }
+  ],
+  "tourCategories": [
+    { "id": "all", "label": "Tümü" },
+    { "id": "exterior", "label": "Dış Mekan" },
+    { "id": "interior", "label": "İç Mekan" }
+  ],
+  "tourNodes": [
+    {
+      "id": "node_01_courtyard",
+      "number": "01",
+      "expectedFile": "node_01_courtyard.png",
+      "name": "Giriş Avlusu",
+      "shortName": "Avlu",
+      "category": "exterior",
+      "summary": "Ana yapıya yaklaşım ve karşılama noktası. İleri ok yönünü takip ederek içeri girin.",
+      "panoImage": "/media/panos/node_01_courtyard.jpg",
+      "isReady": true,
+      "defaultYawDeg": 180,
+      "northOffsetDeg": 0,
+      "planPos": { "x": 50, "y": 16 },
+      "links": ["node_02_atrium"]
+    },
+    {
+      "id": "node_02_atrium",
+      "number": "02",
+      "expectedFile": "node_02_atrium.png",
+      "name": "Merkez Atrium",
+      "shortName": "Atrium",
+      "category": "interior",
+      "summary": "Tüm iç mekan kanatlarına dağılan ana kesişim noktası. Oklar kat planı konumuna göre otomatik hizalanır.",
+      "panoImage": "/media/panos/node_02_atrium.jpg",
+      "isReady": true,
+      "defaultYawDeg": 0,
+      "northOffsetDeg": 0,
+      "planPos": { "x": 50, "y": 44 },
+      "links": ["node_01_courtyard", "node_03_gallery", "node_04_studio", "node_05_lounge"]
+    },
+    {
+      "id": "node_03_gallery",
+      "number": "03",
+      "expectedFile": "node_03_gallery.png",
+      "name": "Galeri Salonu",
+      "shortName": "Galeri",
+      "category": "interior",
+      "summary": "Sergi ve dingin oturma alanı olarak kurgulanan batı kanadı.",
+      "panoImage": "/media/panos/node_03_gallery.jpg",
+      "isReady": true,
+      "defaultYawDeg": 90,
+      "northOffsetDeg": 0,
+      "planPos": { "x": 22, "y": 44 },
+      "links": ["node_02_atrium", "node_04_studio"]
+    },
+    {
+      "id": "node_04_studio",
+      "number": "04",
+      "expectedFile": "node_04_studio.png",
+      "name": "Atölye & Mutfak",
+      "shortName": "Atölye",
+      "category": "interior",
+      "summary": "Üretim ve servis çekirdeğini barındıran güney kanat.",
+      "panoImage": "/media/panos/node_04_studio.jpg",
+      "isReady": true,
+      "defaultYawDeg": 0,
+      "northOffsetDeg": 0,
+      "planPos": { "x": 36, "y": 76 },
+      "links": ["node_02_atrium", "node_03_gallery", "node_05_lounge"]
+    },
+    {
+      "id": "node_05_lounge",
+      "number": "05",
+      "expectedFile": "node_05_lounge.png",
+      "name": "Teras Lounge",
+      "shortName": "Lounge",
+      "category": "interior",
+      "summary": "Özel davetler ve sakin buluşmalar için ayrılan doğu lounge hacmi.",
+      "panoImage": "/media/panos/node_05_lounge.jpg",
+      "isReady": true,
+      "defaultYawDeg": -90,
+      "northOffsetDeg": 0,
+      "planPos": { "x": 76, "y": 54 },
+      "links": ["node_02_atrium", "node_04_studio"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+raw_renders/*
+!raw_renders/README.md
+*.blend*
+.env*
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
